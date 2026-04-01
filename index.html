@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOGICA 5.0 — Round 2 Results | ACM RSCOE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Header -->
+  <header class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="logo-wrap">
+        <img src="acm-logo.png" alt="ACM RSCOE Logo" class="acm-logo" />
+      </div>
+
+      <div class="college-info">
+        <p class="dept-label">Department of Computer Engineering</p>
+        <p class="college-label">JSPM's Rajarshi Shahu College of Engineering, Pune</p>
+      </div>
+
+      <div class="event-tag">
+        <span class="tag-dot"></span>
+        <span>PRESENTS</span>
+      </div>
+
+      <h1 class="event-title">
+        <span class="logica-text">LOGICA</span>
+        <span class="version-badge">5.0</span>
+      </h1>
+
+      <div class="round-pill">
+        <span class="round-icon"></span>
+        <span>Round 2 — Selected Teams</span>
+      </div>
+
+      <p class="hero-sub">
+        Congratulations to all participants who qualified for the second round!<br />
+        Your innovative ideas, logical thinking, and impressive presentations truly stood out.
+      </p>
+
+      <div class="scroll-hint">
+        <span>Scroll to see selected teams</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats Strip -->
+  <section class="stats-strip">
+    <div class="stat">
+      <span class="stat-num" data-target="25">0</span>
+      <span class="stat-label">Teams Selected</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <span class="stat-num" data-target="10">0</span>
+      <span class="stat-label">Colleges Represented</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <span class="stat-num" data-target="5">0</span>
+      <span class="stat-label">Edition</span>
+    </div>
+  </section>
+
+  <!-- Results Section -->
+  <section class="results-section">
+    <div class="section-header">
+      <div class="section-line"></div>
+      <h2 class="section-title">SELECTED TEAMS</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Search & Filter -->
+    <div class="controls">
+      <div class="search-wrap">
+        <span class="search-icon"></span>
+        <input type="text" id="searchInput" placeholder="Search team or college..." />
+      </div>
+      <div class="filter-wrap">
+        <select id="collegeFilter">
+          <option value="">All Colleges</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Count -->
+    <div class="result-count" id="resultCount">Showing 25 teams</div>
+
+    <!-- Cards Grid -->
+    <div class="cards-grid" id="cardsGrid"></div>
+
+    <!-- No results -->
+    <div class="no-results hidden" id="noResults">
+      <span></span>
+      <p>No teams found. Try a different search.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="acm-logo.png" alt="ACM RSCOE" class="footer-acm" />
+      <div>
+        <p class="footer-college">JSPM's Rajarshi Shahu College of Engineering</p>
+        <p class="footer-dept">Department of Computer Engineering · ACM Student Chapter</p>
+      </div>
+    </div>
+    <div class="footer-note">
+      Best of luck for the next stage — keep innovating, keep thinking, and keep shining! 🚀
+    </div>
+    <div class="footer-copy">© 2026 ACM RSCOE Student Chapter · LOGICA 5.0</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
